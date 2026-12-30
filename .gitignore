@@ -1,0 +1,56 @@
+# ==== Исполняемые файлы и артефакты сборки ====
+*.exe
+dz_admin/build/
+dz_admin/dist/
+__pycache__/
+*.pyc
+build_log.txt
+
+# ==== Конфиги и секреты (НИКОГДА не коммитить) ====
+.dz_admin_config.json
+.dz_server_config.json
+*.bak
+
+# ==== Внутренняя документация (личные данные) ====
+dz_admin/HANDOFF.md
+
+# ==== Атласы карт, исходники иконок и данные мастерской (~700 МБ, в репо не нужны) ====
+mapwork/
+dzserver/
+dev_history/
+js/
+content-*.js
+mapHost-*.js
+PublicMapPage-*.js
+useMarkerGroups-*.js
+items.json
+nasdara_game.json
+nasdara_mission.json
+tiers.png
+tile_*.png
+tile_*.webp
+nasdara.html
+mapwork_log.txt
+
+# ==== Dev-утилиты рабочего стола (не часть программы) ====
+tcl_copy/
+build_viewer.py
+download_mapwork.py
+stitch_mapwork.py
+retry_missing.py
+sizes.py
+night_run.py
+icons_prompts.txt
+patch_*.py
+upd_handoff.py
+i18n_step1.py
+make_round_icon.py
+test_live_cfg.py
+apply_time_cfg.py
+audit_*.py
+test_restart.py
+restart_log.txt
+
+# ==== Старые архивы ====
+*.zip
+*.7z
